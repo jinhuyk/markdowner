@@ -10,6 +10,8 @@
 
 发行版 DMG 尚未通过 Apple 公证，macOS 可能会阻止首次启动。[Apple 的应用打开指南](https://support.apple.com/zh-cn/102445)
 
+通过应用菜单中的 **Check for Updates…** 检查新版本并打开安装 DMG。
+
 ## 使用
 
 - 用工具栏的 **Edit**、**Split** 和 **Preview** 切换编辑、并排和预览模式，也可调整缩放倍率。在并排模式中，拖动中间的分隔线即可调整宽度。

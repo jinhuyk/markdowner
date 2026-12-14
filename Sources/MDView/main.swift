@@ -48,13 +48,21 @@ struct MarkdownDocument: FileDocument {
 // MARK: - App Definition
 
 struct MDViewApp: App {
+    @StateObject private var updates = MarkdownUpdateController()
+
     var body: some Scene {
         DocumentGroup(newDocument: MarkdownDocument()) { file in
             let filename = file.fileURL?.deletingPathExtension().lastPathComponent ?? "Untitled"
             MarkdownEditorView(document: file.$document, filename: filename)
         }
         .defaultSize(width: 1340, height: 840)
-        .commands { MarkdownFormattingCommands() }
+        .commands {
+            CommandGroup(after: .appInfo) {
+                Button(updates.activity ?? "Check for Updates…") { updates.check() }
+                    .disabled(updates.activity != nil)
+            }
+            MarkdownFormattingCommands()
+        }
     }
 }
 

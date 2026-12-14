@@ -10,6 +10,8 @@ macOS 14 이상에서 실행되는 오프라인 Markdown 편집기입니다.
 
 배포용 DMG에는 Apple 공증이 적용되어 있지 않습니다. 첫 실행에서 macOS가 앱을 차단할 수 있습니다. [Apple의 macOS 앱 열기 안내](https://support.apple.com/ko-kr/102445)
 
+앱 메뉴의 **Check for Updates…**에서 새 버전을 확인하고 설치용 DMG를 열 수 있습니다.
+
 ## 사용
 
 - 상단 도구 막대에서 Edit, Split, Preview를 전환하고 배율을 조절합니다. Outline에서 문서 제목을 클릭하면 해당 원문 줄로 이동합니다. 나란히 보기에서는 가운데 구분선을 드래그해 너비를 바꿀 수 있습니다.
