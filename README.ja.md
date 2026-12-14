@@ -10,7 +10,7 @@ macOS 14 以降で動作する、オフラインの Markdown エディタです�
 
 配布用 DMG は Apple の公証を受けていないため、初回起動時に macOS によってブロックされる場合があります。[Apple のアプリを開く方法](https://support.apple.com/ja-jp/102445)
 
-アプリメニューの **Check for Updates…** で新しいバージョンを確認し、インストール用 DMG を開けます。
+アプリメニューの **Check for Updates…** で新版を確認できます。**Install and Relaunch** を選ぶと、Sparkle が署名を検証し、更新をインストールしてアプリを再起動します。
 
 ## 使い方
 
@@ -35,3 +35,4 @@ macOS 14 以降で動作する、オフラインの Markdown エディタです�
 ## ライセンス
 
 markdowner のソースコードは [MIT](LICENSE) ライセンスです。同梱の markdown-it 14.2.0 と MathJax 3.2.2 には、それぞれの[ライセンス](Sources/MDView/Resources/Preview)が適用されます。
+Sparkle 更新フレームワークとその[ライセンス](Assets/Sparkle.LICENSE)も同梱しています。

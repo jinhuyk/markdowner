@@ -10,7 +10,7 @@
 
 发行版 DMG 尚未通过 Apple 公证，macOS 可能会阻止首次启动。[Apple 的应用打开指南](https://support.apple.com/zh-cn/102445)
 
-通过应用菜单中的 **Check for Updates…** 检查新版本并打开安装 DMG。
+通过应用菜单中的 **Check for Updates…** 检查新版本。选择 **Install and Relaunch** 后，Sparkle 会验证签名、安装更新并重新打开应用。
 
 ## 使用
 
@@ -35,3 +35,4 @@
 ## 许可证
 
 markdowner 源代码采用 [MIT 许可证](LICENSE)。随应用发布的 markdown-it 14.2.0 和 MathJax 3.2.2 各自遵循其[许可证](Sources/MDView/Resources/Preview)。
+应用也包含 Sparkle 更新框架及其[许可证](Assets/Sparkle.LICENSE)。

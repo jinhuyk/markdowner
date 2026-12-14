@@ -58,8 +58,8 @@ struct MDViewApp: App {
         .defaultSize(width: 1340, height: 840)
         .commands {
             CommandGroup(after: .appInfo) {
-                Button(updates.activity ?? "Check for Updates…") { updates.check() }
-                    .disabled(updates.activity != nil)
+                Button("Check for Updates…") { updates.check() }
+                    .disabled(!updates.canCheck)
             }
             MarkdownFormattingCommands()
         }

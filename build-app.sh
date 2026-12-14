@@ -12,12 +12,14 @@ APP_NAME="$(/usr/libexec/PlistBuddy -c 'Print CFBundleDisplayName' Info.plist)"
 APP_DIR="$SCRIPT_DIR/.build/$APP_NAME.app"
 
 rm -rf "$APP_DIR"
-mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources"
+mkdir -p "$APP_DIR/Contents/MacOS" "$APP_DIR/Contents/Resources" "$APP_DIR/Contents/Frameworks"
 
 cp "$EXECUTABLE" "$APP_DIR/Contents/MacOS/MDView"
 chmod +x "$APP_DIR/Contents/MacOS/MDView"
 cp "$SCRIPT_DIR/Info.plist" "$APP_DIR/Contents/Info.plist"
 cp -R "$BIN_DIR/MDView_MDView.bundle" "$APP_DIR/Contents/Resources/"
+ditto "$BIN_DIR/Sparkle.framework" "$APP_DIR/Contents/Frameworks/Sparkle.framework"
+cp Assets/Sparkle.LICENSE "$APP_DIR/Contents/Resources/"
 ICON_WORK_DIR="$(mktemp -d)"
 trap 'rm -rf "$ICON_WORK_DIR"' EXIT
 ICON_SET="$ICON_WORK_DIR/AppIcon.iconset"
@@ -31,5 +33,7 @@ done
 iconutil -c icns "$ICON_SET" -o "$APP_DIR/Contents/Resources/AppIcon.icns"
 
 printf 'APPL????' > "$APP_DIR/Contents/PkgInfo"
+codesign --force --sign - "$APP_DIR"
+codesign --verify --deep --strict "$APP_DIR"
 
 echo "Built $APP_DIR"

@@ -26,7 +26,7 @@ mkdir -p "$STAGING/image"
 xcrun lipo -create "$APP_BINARY" "$CROSS_BIN_DIR/MDView" -output "$STAGING/MDView"
 install -m 755 "$STAGING/MDView" "$APP_BINARY"
 codesign --force --sign - "$APP_DIR"
-codesign --verify --strict "$APP_DIR"
+codesign --verify --deep --strict "$APP_DIR"
 
 ditto "$APP_DIR" "$STAGING/image/$APP_NAME.app"
 ln -s /Applications "$STAGING/image/Applications"
