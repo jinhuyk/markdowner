@@ -1,5 +1,7 @@
 # markdowner
 
+**한국어** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 macOS 14 이상에서 실행되는 오프라인 Markdown 편집기입니다.
 
 ## 설치
