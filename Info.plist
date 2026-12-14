@@ -55,6 +55,8 @@
 	<string>https://raw.githubusercontent.com/jinhuyk/markdowner/main/appcast.xml</string>
 	<key>SUPublicEDKey</key>
 	<string>6qpMiYWvTwBjxkFWkXKoxveToS96MpCZCc6stwYxU0E=</string>
+	<key>SURequireFeedBundleIdentifier</key>
+	<true/>
 	<key>SURequireSignedFeed</key>
 	<true/>
 	<key>SUVerifyUpdateBeforeExtraction</key>

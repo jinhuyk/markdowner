@@ -32,6 +32,10 @@ macOS 14 이상에서 실행되는 오프라인 Markdown 편집기입니다.
 
 두 아키텍처용 DMG와 SHA-256 파일은 `./package-dmg.sh`로 만들 수 있습니다. 빌드 도구는 macOS 26 이상 SDK를 포함한 Xcode Command Line Tools 또는 Xcode가 필요합니다.
 
+## 업데이트 배포
+
+`./package-dmg.sh`로 만든 새 DMG와 릴리스 노트를 빈 디렉터리에 둡니다. Sparkle의 `generate_appcast --account jinhuyk.markdowner --download-url-prefix https://github.com/jinhuyk/markdowner/releases/download/v<버전>/ --embed-release-notes <디렉터리>`로 서명된 배포 목록을 생성합니다. GitHub 릴리스에 DMG를 올린 뒤 생성된 `appcast.xml`을 저장소 루트에 반영합니다. 서명에 필요한 개인 키는 빌드 Mac의 키체인에 있습니다.
+
 ## 라이선스
 
 markdowner 소스 코드는 [MIT](LICENSE)입니다. 앱에 포함된 markdown-it 14.2.0과 MathJax 3.2.2는 각자의 [라이선스](Sources/MDView/Resources/Preview)를 따릅니다.
