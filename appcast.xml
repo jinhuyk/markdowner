@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>markdowner</title>
+        <sparkle:bundleIdentifier>com.mdview.app</sparkle:bundleIdentifier>
+        <item>
+            <title>1.0.4</title>
+            <pubDate>Mon, 14 Dec 2026 21:58:54 +0900</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Sparkle verifies signed updates, then installs and relaunches markdowner from the app.</p>
+]]></description>
+            <enclosure url="https://github.com/jinhuyk/markdowner/releases/download/v1.0.4/markdowner-1.0.4-update.zip" length="2635105" type="application/octet-stream" sparkle:edSignature="7/dXnB+WtzE9Qud8tRO5CvToeUhnvIWVSH09ZrrOzUXRBYMlQonaj/eaN8OolcVRpuKpLXI5ApyPuhVillrRCw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 97rvVkaZDPZAQnQ8gqIOk6BS7MqgqKny/cfivZ0E9piHtUeZdfLh15Aqz6tTYTF2NHuyQyvAUBOkSvtqixogBQ==
+length: 1275
+-->

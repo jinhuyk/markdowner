@@ -34,7 +34,7 @@ macOS 14 이상에서 실행되는 오프라인 Markdown 편집기입니다.
 
 ## 업데이트 배포
 
-`./package-dmg.sh`로 만든 새 DMG와 릴리스 노트를 빈 디렉터리에 둡니다. Sparkle의 `generate_appcast --account jinhuyk.markdowner --download-url-prefix https://github.com/jinhuyk/markdowner/releases/download/v<버전>/ --embed-release-notes <디렉터리>`로 서명된 배포 목록을 생성합니다. GitHub 릴리스에 DMG를 올린 뒤 생성된 `appcast.xml`을 저장소 루트에 반영합니다. 서명에 필요한 개인 키는 빌드 Mac의 키체인에 있습니다.
+`./package-dmg.sh`로 빌드한 앱을 `ditto -c -k --keepParent .build/markdowner.app markdowner-update.zip`으로 압축한 뒤, ZIP과 릴리스 노트를 빈 디렉터리에 둡니다. Sparkle의 `generate_appcast --account jinhuyk.markdowner --download-url-prefix https://github.com/jinhuyk/markdowner/releases/download/v<버전>/ --embed-release-notes <디렉터리>`로 서명된 배포 목록을 생성합니다. GitHub 릴리스에 DMG와 자동 업데이트용 ZIP을 올린 뒤 생성된 `appcast.xml`을 저장소 루트에 반영합니다. 서명에 필요한 개인 키는 빌드 Mac의 키체인에 있습니다.
 
 ## 라이선스
 
